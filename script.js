@@ -21,6 +21,11 @@ const LINKS = {
         nome: "PF Lojas",
         url: "https://nxt-sigma.vercel.app/",
         desc: "Sistema de vendas Pessoa Física das lojas NXT"
+      },
+      {
+        nome: "Produção Diária",
+        url: "https://nxtlojas-hash.github.io/form-producao/",
+        desc: "Lançamento de motos montadas na fábrica"
       }
     ]
   },
